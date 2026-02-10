@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIAGNÓSTICO VISUAL - Vídeo Hero</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #1a1a1a;
+      color: white;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 {
+      color: #00ff00;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .section {
+      background: #2a2a2a;
+      border: 2px solid #444;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .section h2 {
+      color: #FFD700;
+      margin-bottom: 15px;
+    }
+    .metric {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      margin: 5px 0;
+      background: #333;
+      border-radius: 4px;
+    }
+    .metric-label {
+      color: #aaa;
+    }
+    .metric-value {
+      color: #00ff00;
+      font-weight: bold;
+      font-family: monospace;
+    }
+    .status {
+      display: inline-block;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-weight: bold;
+      margin: 5px;
+    }
+    .status.ok {
+      background: #00ff00;
+      color: #000;
+    }
+    .status.warning {
+      background: #ff9900;
+      color: #000;
+    }
+    .status.error {
+      background: #ff0000;
+      color: #fff;
+    }
+    .visual-diagram {
+      margin: 20px 0;
+      padding: 20px;
+      background: #000;
+      border: 1px solid #444;
+      border-radius: 4px;
+      font-family: monospace;
+      line-height: 1.8;
+    }
+    .highlight-header { color: #FFD700; }
+    .highlight-gap { color: #00ff00; }
+    .highlight-video { color: #00bfff; }
+    .button {
+      background: #FFD700;
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      margin: 5px;
+    }
+    .button:hover {
+      background: #FFA500;
+    }
+    iframe {
+      width: 100%;
+      height: 800px;
+      border: 3px solid #FFD700;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 DIAGNÓSTICO VISUAL - VÍDEO HERO GUZTEC</h1>
+    
+    <div class="section">
+      <h2>📊 Métricas do Header e Vídeo</h2>
+      <div class="metric">
+        <span class="metric-label">Header altura (medida):</span>
+        <span class="metric-value" id="headerHeight">Carregando...</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Vídeo margin-top (aplicado):</span>
+        <span class="metric-value" id="videoMargin">Carregando...</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Gap entre header e vídeo:</span>
+        <span class="metric-value" id="gap">Carregando...</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Vídeo position top:</span>
+        <span class="metric-value" id="videoTop">Carregando...</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Status:</span>
+        <span class="metric-value" id="status">Analisando...</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🎯 Diagnóstico Automático</h2>
+      <div id="diagnostics">
+        <p>Carregando iframe do index.html...</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>📐 Diagrama Visual</h2>
+      <div class="visual-diagram" id="diagram">
+        Aguardando medições...
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🎬 Preview do Site</h2>
+      <button class="button" onclick="recarregarIframe()">🔄 Recarregar</button>
+      <button class="button" onclick="medirNovamente()">📏 Medir Novamente</button>
+      <iframe id="siteFrame" src="index.html"></iframe>
+    </div>
+  </div>
+
+  <script>
+    let iframe;
+    let iframeDoc;
+    let headerHeight = 0;
+    let videoMargin = 0;
+
+    function recarregarIframe() {
+      const frame = document.getElementById('siteFrame');
+      frame.src = frame.src;
+      setTimeout(medirNovamente, 3000);
+    }
+
+    function medirNovamente() {
+      iframe = document.getElementById('siteFrame');
+      
+      try {
+        iframeDoc = iframe.contentDocument || iframe.contentWindow.document;
+        
+        const header = iframeDoc.getElementById('header');
+        const videoHero = iframeDoc.querySelector('.hero-banner-industrial');
+        
+        if (header && videoHero) {
+          headerHeight = header.offsetHeight;
+          const computedStyle = window.getComputedStyle(videoHero);
+          videoMargin = parseInt(computedStyle.marginTop);
+          
+          const headerBottom = header.offsetTop + headerHeight;
+          const videoTop = videoHero.offsetTop;
+          const gap = videoTop - headerBottom;
+          
+          // Atualizar métricas
+          document.getElementById('headerHeight').textContent = headerHeight + 'px';
+          document.getElementById('videoMargin').textContent = videoMargin + 'px';
+          document.getElementById('gap').textContent = gap + 'px';
+          document.getElementById('videoTop').textContent = videoTop + 'px';
+          
+          // Diagnóstico
+          let diagnostics = '';
+          let status = '';
+          
+          if (videoMargin >= headerHeight) {
+            diagnostics += '<span class="status ok">✅ Margin-top adequado</span>';
+            status = '✅ OK';
+          } else {
+            diagnostics += '<span class="status error">❌ Margin-top insuficiente</span>';
+            status = '❌ PROBLEMA';
+          }
+          
+          if (gap >= 5) {
+            diagnostics += '<span class="status ok">✅ Gap visível</span>';
+          } else if (gap >= 0) {
+            diagnostics += '<span class="status warning">⚠️ Gap mínimo</span>';
+          } else {
+            diagnostics += '<span class="status error">❌ Sobreposição detectada</span>';
+            status = '❌ SOBREPOSTO';
+          }
+          
+          if (videoTop > headerHeight) {
+            diagnostics += '<span class="status ok">✅ Vídeo abaixo do header</span>';
+          } else {
+            diagnostics += '<span class="status error">❌ Vídeo sobrepõe header</span>';
+            status = '❌ SOBREPOSTO';
+          }
+          
+          document.getElementById('diagnostics').innerHTML = diagnostics;
+          document.getElementById('status').textContent = status;
+          
+          // Diagrama
+          const diagram = `
+<span class="highlight-header">┌────────────────────────────────┐
+│                                │
+│         HEADER                 │ ← ${headerHeight}px
+│                                │
+└────────────────────────────────┘</span>
+  ↑ Fim do header: ${headerHeight}px
+  
+<span class="highlight-gap">  ↓ Gap: ${gap}px ${gap < 0 ? '❌ NEGATIVO!' : gap < 5 ? '⚠️ MUITO PEQUENO' : '✅ OK'}</span>
+  
+<span class="highlight-video">┌────────────────────────────────┐
+│                                │
+│     VÍDEO HERO                 │ ← Começa em ${videoTop}px
+│     margin-top: ${videoMargin}px       │
+│                                │
+└────────────────────────────────┘</span>
+
+<strong>ANÁLISE:</strong>
+${videoMargin >= headerHeight ? '✅ Margin aplicado corretamente' : '❌ Margin insuficiente'}
+${gap >= 10 ? '✅ Espaço visual adequado (10px+)' : gap >= 5 ? '⚠️ Espaço mínimo (5-9px)' : gap >= 0 ? '⚠️ Espaço crítico (0-4px)' : '❌ SOBREPOSIÇÃO! (gap negativo)'}
+${videoTop > (headerHeight + 5) ? '✅ Vídeo bem posicionado' : '❌ Vídeo muito próximo/sobreposto'}
+`;
+          
+          document.getElementById('diagram').innerHTML = diagram;
+          
+          console.log('🔍 DIAGNÓSTICO COMPLETO:');
+          console.log('Header altura:', headerHeight + 'px');
+          console.log('Vídeo margin-top:', videoMargin + 'px');
+          console.log('Gap:', gap + 'px');
+          console.log('Vídeo top:', videoTop + 'px');
+          console.log('Status:', status);
+          
+        } else {
+          document.getElementById('diagnostics').innerHTML = '<span class="status error">❌ Elementos não encontrados</span>';
+        }
+      } catch (e) {
+        document.getElementById('diagnostics').innerHTML = '<span class="status error">❌ Erro de acesso ao iframe: ' + e.message + '</span>';
+        console.error('Erro:', e);
+      }
+    }
+    
+    // Aguardar iframe carregar
+    window.addEventListener('load', function() {
+      setTimeout(medirNovamente, 3000);
+    });
+  </script>
+</body>
+</html>

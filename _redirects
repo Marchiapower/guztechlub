@@ -1,0 +1,11 @@
+# Cloudflare Pages Redirects
+# Redirects antigos para manter compatibilidade
+
+/services.html /solutions.html 301
+/products.html /solutions.html 301
+/news.html /resources.html 301
+
+# Redirect sem extensão
+/services /solutions.html 301
+/products /solutions.html 301
+/news /resources.html 301

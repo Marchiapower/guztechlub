@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guztec - Chemical Technology & Innovation. Advanced chemical solutions for a sustainable future.">
+  <title>Guztec - Chemical Technology & Innovation</title>
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Preload hero image for instant display -->
+  <link rel="preload" as="image" href="images/hero-banner-industrial.jpg">
+  
+  <!-- DNS Prefetch para CDNs -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="https://unpkg.com">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome com media print (carrega depois) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/gold-refinement.css">
+  <link rel="stylesheet" href="css/video-optimization.css">
+  <link rel="stylesheet" href="css/scale-adjustment.css">
+  <!-- Responsividade Unificada -->
+  <link rel="stylesheet" href="css/responsive-unified.css">
+  <!-- Correção Bandeiras Circulares -->
+  <link rel="stylesheet" href="css/bandeiras-circulares-fix.css">
+  <!-- Correção Header Universal - DEVE VIR POR ÚLTIMO -->
+  <link rel="stylesheet" href="css/header-fix-universal.css">
+  
+  <!-- Critical CSS Inline -->
+  <style>
+    body { margin: 0; padding: 0; padding-top: 245px; font-family: 'Open Sans', sans-serif; opacity: 1 !important; }
+    .hero { margin-top: 0; min-height: 100vh; overflow: hidden; }
+    .logo-image { height: 350px; }
+    .header { height: auto; padding: 0; }
+    .header .container { gap: 0; padding: 0.5rem 0 0.25rem 0; justify-content: flex-start; }
+    .header .logo-row { padding-top: 0.5rem; }
+  </style>
+</head>
+<body style="opacity: 1 !important;">
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- HEADER UNIFICADO - LOGO + NAVEGAÇÃO JUNTOS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <header class="header-unified" id="header">
+    <div class="container">
+      
+      <!-- Logo Grande Centralizado -->
+      <div class="logo-section">
+        <a href="index.html" class="logo">
+          <img src="images/logo-guztec-oficial.png?v=20260106" alt="GuztecLub - Chemical Technology & Innovation" class="logo-image">
+        </a>
+      </div>
+      
+    </div>
+    
+    <!-- Navegação com bordas douradas de ponta a ponta -->
+    <div class="nav-wrapper-full-width">
+      <div class="container">
+        <nav class="nav-section">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">Sobre</a></li>
+            <li><a href="founder.html" data-i18n="nav.founder">Fundador</a></li>
+            <li><a href="technology.html" data-i18n="nav.technology">Tecnologia</a></li>
+            <li><a href="solutions.html" data-i18n="nav.solutions">Soluções</a></li>
+            <li><a href="resources.html" data-i18n="nav.resources">Recursos</a></li>
+            <li><a href="events.html" data-i18n="nav.events">Eventos</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contato</a></li>
+          </ul>
+          
+          <!-- Language Selector -->
+          <div class="language-selector">
+            <a href="#" class="lang-option" data-lang="pt-BR" title="Português">
+              <img src="images/flags/br.svg" alt="Português">
+            </a>
+            <a href="#" class="lang-option" data-lang="en-US" title="English">
+              <img src="images/flags/us.svg" alt="English">
+            </a>
+            <a href="#" class="lang-option" data-lang="es" title="Español">
+              <img src="images/flags/es.svg" alt="Español">
+            </a>
+          </div>
+          
+          <!-- Mobile Menu Toggle -->
+          <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- HERO BANNER INDUSTRIAL VIDEO COM TEXTO -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="hero-banner-industrial">
+    <video class="hero-banner-video" 
+           autoplay 
+           loop 
+           muted 
+           playsinline
+           preload="none"
+           poster="images/hero-banner-industrial.jpg"
+           loading="eager">
+      <source src="images/hero-banner-industrial-video.mp4" type="video/mp4">
+      <!-- Fallback para navegadores antigos -->
+      <img src="images/hero-banner-industrial.jpg" 
+           alt="Guztec - Industrial Chemistry Solutions" 
+           class="hero-banner-image">
+    </video>
+    
+    
+    <!-- Overlay escuro sutil para legibilidade -->
+    <div class="banner-overlay"></div>
+    
+    <!-- Texto sobre o vídeo -->
+    <div class="banner-content">
+      <h1 class="banner-title" data-i18n="hero.title">
+        A Tecnologia que Move as Maiores Usinas do Mundo
+      </h1>
+      <p class="banner-subtitle" data-i18n="hero.subtitle">
+        50 anos de expertise em lubrificantes industriais e óleos de laminação. ROI comprovado de mais de USD 1 milhão no primeiro ano.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- ABOUT US SECTION WITH RECEPTION PHOTO -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section" style="background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%); padding: 4rem 0;">
+    <div class="container">
+      <div class="grid grid-2" style="gap: 3rem; align-items: center;">
+        <!-- Imagem da Recepção -->
+        <div class="fade-in">
+          <img src="images/foto-2-recepcao-corporativa.jpg" 
+               alt="Recepção GuztecLub - Chemical Technology & Innovation" 
+               style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,0.15);"
+               loading="lazy">
+        </div>
+        
+        <!-- Conteúdo -->
+        <div class="fade-in">
+          <h2 style="color: #002147; font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: 700;">
+            Bem-vindo à GuztecLub
+          </h2>
+          <p style="color: #555; font-size: 1.2rem; line-height: 1.8; margin-bottom: 1.5rem;">
+            Com <strong style="color: #DAA520;">50 anos de experiência</strong> em tecnologia química, 
+            a GuztecLub é referência global em soluções para laminação de aço.
+          </p>
+          <p style="color: #555; font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+            Nossa sede corporativa combina <strong>inovação</strong>, <strong>tecnologia</strong> 
+            e <strong>excelência</strong> para atender as maiores usinas do mundo em 5 continentes.
+          </p>
+          
+          <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+            <div style="text-align: center; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); flex: 1;">
+              <div style="color: #DAA520; font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem;">50+</div>
+              <div style="color: #555; font-size: 0.95rem;">Anos de Experiência</div>
+            </div>
+            <div style="text-align: center; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); flex: 1;">
+              <div style="color: #DAA520; font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem;">5</div>
+              <div style="color: #555; font-size: 0.95rem;">Continentes</div>
+            </div>
+            <div style="text-align: center; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); flex: 1;">
+              <div style="color: #DAA520; font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem;">2</div>
+              <div style="color: #555; font-size: 0.95rem;">Tecnologias (SDT/ADT)</div>
+            </div>
+          </div>
+          
+          <a href="about.html" class="btn" style="background: #DAA520; color: #002147; padding: 1rem 2rem; font-size: 1.1rem;">
+            Conheça Nossa História
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- 3 CTAs PRINCIPAIS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-white" id="main-ctas">
+    <div class="container">
+      <div class="section-header text-center fade-in">
+        <h2 class="section-title" data-i18n="home.ctas.title">O Que Você Procura?</h2>
+        <p class="section-subtitle" data-i18n="home.ctas.subtitle">Explore nossas principais áreas</p>
+      </div>
+
+      <div class="grid grid-3" style="gap: 2rem; margin-top: 3rem;">
+        <!-- CTA 1: Tecnologia -->
+        <div class="card fade-in" style="text-align: center; padding: 3rem 2rem; border: 2px solid #e0e0e0; transition: all 0.3s; cursor: pointer;" onmouseover="this.style.borderColor='#DAA520'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'">
+          <div style="width: 100px; height: 100px; margin: 0 auto 2rem; border-radius: 50%; background: linear-gradient(135deg, #002147, #004080); display: flex; align-items: center; justify-content: center; border: 4px solid #DAA520;">
+            <i class="fas fa-flask" style="font-size: 3rem; color: #DAA520;"></i>
+          </div>
+          <h3 style="color: #002147; font-size: 1.8rem; margin-bottom: 1rem;" data-i18n="home.cta.tech.title">
+            <i class="fas fa-microscope" style="color: #DAA520; margin-right: 0.5rem;"></i>Tecnologia
+          </h3>
+          <p style="color: #666; font-size: 1.1rem; line-height: 1.7; margin-bottom: 2rem;" data-i18n="home.cta.tech.desc">
+            Conheça nossas tecnologias SDT e ADT que revolucionaram a laminação de aço
+          </p>
+          <a href="technology.html" class="btn btn-primary" style="width: 100%;" data-i18n="home.cta.tech.button">
+            Ver Tecnologias
+          </a>
+        </div>
+
+        <!-- CTA 2: Soluções -->
+        <div class="card fade-in" style="text-align: center; padding: 3rem 2rem; border: 2px solid #e0e0e0; transition: all 0.3s; cursor: pointer;" onmouseover="this.style.borderColor='#DAA520'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'">
+          <div style="width: 100px; height: 100px; margin: 0 auto 2rem; border-radius: 50%; background: linear-gradient(135deg, #002147, #004080); display: flex; align-items: center; justify-content: center; border: 4px solid #DAA520;">
+            <i class="fas fa-industry" style="font-size: 3rem; color: #DAA520;"></i>
+          </div>
+          <h3 style="color: #002147; font-size: 1.8rem; margin-bottom: 1rem;" data-i18n="home.cta.solutions.title">
+            <i class="fas fa-industry" style="color: #DAA520; margin-right: 0.5rem;"></i>Soluções
+          </h3>
+          <p style="color: #666; font-size: 1.1rem; line-height: 1.7; margin-bottom: 2rem;" data-i18n="home.cta.solutions.desc">
+            Óleos de laminação quente e fria para diferentes indústrias
+          </p>
+          <a href="solutions.html" class="btn btn-primary" style="width: 100%;" data-i18n="home.cta.solutions.button">
+            Ver Soluções
+          </a>
+        </div>
+
+        <!-- CTA 3: Eventos -->
+        <div class="card fade-in" style="text-align: center; padding: 3rem 2rem; border: 2px solid #e0e0e0; transition: all 0.3s; cursor: pointer;" onmouseover="this.style.borderColor='#DAA520'; this.style.transform='translateY(-8px)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'">
+          <div style="width: 100px; height: 100px; margin: 0 auto 2rem; border-radius: 50%; background: linear-gradient(135deg, #002147, #004080); display: flex; align-items: center; justify-content: center; border: 4px solid #DAA520;">
+            <i class="fas fa-calendar-alt" style="font-size: 3rem; color: #DAA520;"></i>
+          </div>
+          <h3 style="color: #002147; font-size: 1.8rem; margin-bottom: 1rem;" data-i18n="home.cta.events.title">
+            📅 Eventos 2026
+          </h3>
+          <p style="color: #666; font-size: 1.1rem; line-height: 1.7; margin-bottom: 2rem;" data-i18n="home.cta.events.desc">
+            Encontre nossa equipe nos principais eventos do setor
+          </p>
+          <a href="events.html" class="btn btn-primary" style="width: 100%;" data-i18n="home.cta.events.button">
+            Ver Eventos
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- FOUNDER STORY: Ver página dedicada founder.html -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+
+  <!-- SDT & ADT TECHNOLOGY SECTION -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section section-navy-refined" style="color: white;">
+    <div class="container">
+      <div class="innovation-grid">
+        <!-- Content Column -->
+        <div class="innovation-content fade-in">
+          <h2 class="innovation-title" style="color: #DAA520;" data-i18n="sdt.title">
+            Tecnologias SDT e ADT
+          </h2>
+          <h3 class="innovation-subtitle" style="color: white;" data-i18n="sdt.subtitle">
+            Soluções para Laminação Leve e Pesada
+          </h3>
+          <p class="innovation-text" style="color: rgba(255,255,255,0.9);" data-i18n="sdt.intro">
+            Esqueça a complexidade das emulsões convencionais. Nossa tecnologia proprietária de Dispersão Estável foi desenvolvida para romper os limites da produtividade na laminação.
+          </p>
+          
+          <div class="sdt-benefits" style="margin-top: 2rem;">
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-check-circle" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #DAA520;" data-i18n="sdt.label1">Padronização Total:</strong>
+              <span style="color: rgba(255,255,255,0.9);" data-i18n="sdt.benefit1">
+                Um único óleo para processar 100% do seu mix de produtos
+              </span>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-check-circle" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #DAA520;" data-i18n="sdt.label2">Limpeza Superior:</strong>
+              <span style="color: rgba(255,255,255,0.9);" data-i18n="sdt.benefit2">
+                Chapas extremamente limpas direto do moinho, sem linhas de limpeza adicionais
+              </span>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-check-circle" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #DAA520;" data-i18n="sdt.label3">Alta Performance:</strong>
+              <span style="color: rgba(255,255,255,0.9);" data-i18n="sdt.benefit3">
+                Superior às emulsões convencionais, reduzindo desgaste e aumentando velocidade
+              </span>
+            </div>
+          </div>
+          
+          <a href="technology.html" class="btn" style="background: #DAA520; color: #002147; margin-top: 2rem;" data-i18n="sdt.cta">
+            Conheça Nossas Tecnologias
+          </a>
+        </div>
+
+        <!-- Image Column -->
+        <div class="innovation-image fade-in">
+          <img src="images/sdt-rolling-mill-worker-vertical.jpg" 
+               alt="Guztec Worker at Rolling Mill - SDT Technology" 
+               loading="lazy"
+               style="border: 3px solid #DAA520; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.4); width: 100%; height: auto; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- NOVA SEÇÃO: NOSSOS PRODUTOS (IMAGEM REAL GUZTEC) -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-white">
+    <div class="container">
+      <h2 class="section-title" data-i18n="products.section.title">Nossos Produtos</h2>
+      <p class="section-subtitle" data-i18n="products.section.subtitle">
+        Soluções químicas de alta performance para a indústria siderúrgica
+      </p>
+
+      <div class="innovation-highlight" style="margin-top: 3rem;">
+        <!-- Image Column -->
+        <div class="innovation-image fade-in">
+          <img src="images/guztec-warehouse-products.jpg" 
+               alt="Guztec Chemical Products Warehouse - Industrial Drums and Containers" 
+               loading="lazy"
+               style="border: 3px solid #DAA520; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);">
+        </div>
+
+        <!-- Content Column -->
+        <div class="innovation-content fade-in">
+          <h3 style="color: #002147; font-size: 2rem; margin-bottom: 1rem;" data-i18n="products.section.heading">
+            Portfólio Completo de Produtos
+          </h3>
+          <p style="color: #555; font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;" data-i18n="products.section.description">
+            Tambores e embalagens com tecnologia Guztec: óleos de laminação a frio e quente, 
+            pickle oils, fluidos hidráulicos de segurança, rust preventives e muito mais.
+          </p>
+          
+          <div style="margin-top: 1.5rem;">
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-check-circle" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #002147;">Óleos de Laminação:</strong>
+              <span style="color: #555;" data-i18n="products.section.benefit1">
+                Tecnologia SDT para laminação a frio e quente
+              </span>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-check-circle" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #002147;">Pickle Oils:</strong>
+              <span style="color: #555;" data-i18n="products.section.benefit2">
+                Proteção superior em processos de decapagem
+              </span>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-check-circle" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #002147;">Fluidos Especiais:</strong>
+              <span style="color: #555;" data-i18n="products.section.benefit3">
+                Rust preventives e fluidos hidráulicos de segurança
+              </span>
+            </div>
+          </div>
+          
+          <a href="products.html" class="btn btn-primary" style="margin-top: 2rem;" data-i18n="products.section.cta">
+            Ver Catálogo Completo
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- NOVA SEÇÃO: NOSSA EQUIPE (IMAGEM REAL GUZTEC) -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+    <div class="container">
+      <h2 class="section-title" data-i18n="team.section.title">Nossa Equipe</h2>
+      <p class="section-subtitle" data-i18n="team.section.subtitle">
+        Profissionais dedicados à excelência em química industrial
+      </p>
+
+      <div class="innovation-highlight" style="margin-top: 3rem;">
+        <!-- Image Column PRIMEIRO -->
+        <div class="innovation-image fade-in">
+          <img src="images/guztec-office-team.jpg" 
+               alt="Guztec Professional Team at Modern Office - Chemical Engineers and Scientists" 
+               loading="lazy"
+               style="border: 3px solid #DAA520; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);">
+        </div>
+
+        <!-- Content Column DEPOIS -->
+        <div class="innovation-content fade-in">
+          <h3 style="color: #002147; font-size: 2rem; margin-bottom: 1rem;" data-i18n="team.section.heading">
+            Expertise e Profissionalismo
+          </h3>
+          <p style="color: #555; font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;" data-i18n="team.section.description">
+            Nossa equipe multidisciplinar combina 50 anos de experiência com tecnologia de ponta 
+            para desenvolver soluções químicas que transformam a indústria siderúrgica global.
+          </p>
+          
+          <div style="margin-top: 1.5rem;">
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-users" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #002147;">Pesquisa & Desenvolvimento:</strong>
+              <span style="color: #555;" data-i18n="team.section.benefit1">
+                Cientistas e engenheiros especializados em química aplicada
+              </span>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-flask" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #002147;">Laboratórios Avançados:</strong>
+              <span style="color: #555;" data-i18n="team.section.benefit2">
+                Equipamentos de última geração para formulação e testes
+              </span>
+            </div>
+            <div style="margin-bottom: 1rem;">
+              <i class="fas fa-award" style="color: #DAA520; margin-right: 0.5rem;"></i>
+              <strong style="color: #002147;">Reconhecimento:</strong>
+              <span style="color: #555;" data-i18n="team.section.benefit3">
+                Gold Award e Pesquisador do Ano em química industrial
+              </span>
+            </div>
+          </div>
+          
+          <a href="about.html" class="btn btn-primary" style="margin-top: 2rem;" data-i18n="team.section.cta">
+            Conheça Nossa História
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- GLOBAL REACH SECTION - MAPA INTERATIVO -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-white global-reach">
+    <div class="container">
+      <h2 class="section-title fade-in" data-i18n="global.title">Alcance Global</h2>
+      <p class="global-subtitle fade-in" data-i18n="global.subtitle">
+        Atendendo clientes em 6 continentes com excelência e inovação
+      </p>
+      
+      <!-- Mapa Interativo Leaflet -->
+      <div id="global-map" class="global-map-container fade-in"></div>
+
+      <!-- Statistics -->
+      <div class="global-stats grid grid-4">
+        <div class="stat-card fade-in">
+          <div class="stat-number">50</div>
+          <div class="stat-label" data-i18n="stats.years">Anos de Expertise Industrial</div>
+        </div>
+        <div class="stat-card fade-in">
+          <div class="stat-number">5</div>
+          <div class="stat-label" data-i18n="stats.continents">Continentes</div>
+        </div>
+        <div class="stat-card fade-in">
+          <div class="stat-number">$1M+</div>
+          <div class="stat-label" data-i18n="stats.roi">ROI Primeiro Ano</div>
+        </div>
+        <div class="stat-card fade-in">
+          <div class="stat-number">100%</div>
+          <div class="stat-label" data-i18n="stats.efficiency">Eficiência Mix Produtos</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <!-- Decorative Hexagons -->
+    <svg class="hexagon-decorative" style="top: 50px; left: 50px; width: 300px; height: 300px;" viewBox="0 0 100 100">
+      <polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="none" stroke="#DAA520" stroke-width="1" opacity="0.05"/>
+    </svg>
+    <svg class="hexagon-decorative" style="bottom: 50px; right: 50px; width: 250px; height: 250px;" viewBox="0 0 100 100">
+      <polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="none" stroke="#DAA520" stroke-width="1" opacity="0.05"/>
+    </svg>
+
+    <div class="container">
+      <div class="footer-content">
+        <!-- Column 1: Logo & About -->
+        <div class="footer-column">
+          <div class="footer-logo">
+            <img src="images/logo-guztec-oficial.png" alt="Guztec" style="height: 80px; width: auto; margin-bottom: 1rem;">
+          </div>
+          <p class="footer-tagline" data-i18n="footer.slogan">"Química Superior"</p>
+          <p data-i18n="footer.description">
+            Liderando a indústria química através da inovação sustentável e entregando soluções superiores que moldam um futuro mais limpo.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+          <h4 data-i18n="footer.quicklinks">Links Rápidos</h4>
+          <a href="index.html" data-i18n="breadcrumb.home">Home</a>
+          <a href="tel:1800.888.9766">1800.888.9766</a>
+          <a href="https://www.guztec.com">www.Guztec.com</a>
+        </div>
+
+        <!-- Column 3: Pages -->
+        <div class="footer-column">
+          <h4 data-i18n="footer.about">Sobre</h4>
+          <a href="about.html" data-i18n="breadcrumb.about">Sobre</a>
+          <a href="services.html" data-i18n="breadcrumb.services">Serviços</a>
+          <a href="technology.html" data-i18n="breadcrumb.technology">Tecnologia</a>
+          <a href="news.html" data-i18n="breadcrumb.news">Notícias</a>
+          <a href="contact.html" data-i18n="breadcrumb.contact">Contato</a>
+        </div>
+
+        <!-- Column 4: Social Media -->
+        <div class="footer-column">
+          <h4 data-i18n="footer.social">Redes Sociais</h4>
+          <a href="#" data-i18n="footer.about.company">Empresa</a>
+          <a href="#" data-i18n="footer.terms">Termos</a>
+          <a href="#" data-i18n="footer.privacy">Política de Privacidade</a>
+          
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)">
+              <i class="fab fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-copyright">
+        <p data-i18n="footer.copyright">&copy; 2025 Guztec. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- SCRIPTS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  
+  <!-- Scripts com defer para melhor performance -->
+  <script src="js/video-loader.js" defer></script>
+  <script src="js/global-map.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/auto-translate.js" defer></script>
+  <script src="js/header-scroll.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

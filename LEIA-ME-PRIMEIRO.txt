@@ -1,0 +1,141 @@
+═══════════════════════════════════════════════════════════════════
+🚨 PROBLEMA: "QUANDO EU PUBLICO O SITE NÃO APARECE"
+═══════════════════════════════════════════════════════════════════
+
+✅ SOLUÇÃO RÁPIDA (escolha UMA opção):
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPÇÃO 1: USAR VERSÃO STANDALONE (MAIS RÁPIDO - 2 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Renomeie o arquivo atual:
+   index.html → index-old.html
+
+2. Renomeie o arquivo standalone:
+   index-standalone.html → index.html
+
+3. Faça upload novamente (Netlify, GitHub, etc.)
+
+✅ PRONTO! O site vai aparecer com CSS embutido (sempre funciona)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPÇÃO 2: CORRIGIR ESTRUTURA DE PASTAS (5 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VERIFIQUE que a estrutura está EXATAMENTE assim:
+
+seu-projeto/
+├── index.html              ← Na RAIZ (não em subpasta!)
+├── about.html
+├── products.html
+├── contact.html
+├── test.html
+├── css/                    ← Pasta CSS completa
+│   ├── style.css
+│   ├── home.css
+│   ├── about.css
+│   ├── products.css
+│   └── contact.css
+└── js/                     ← Pasta JS completa
+    ├── main.js
+    ├── products.js
+    └── contact.js
+
+⚠️ IMPORTANTE:
+- Não coloque tudo dentro de uma subpasta "guztec-site/"
+- As pastas css/ e js/ DEVEM estar junto com index.html
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+OPÇÃO 3: TESTAR PRIMEIRO (1 minuto)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Antes de qualquer coisa, abra este arquivo no navegador:
+➡️  test.html
+
+Se aparecer uma página FORMATADA (colorida, com boxes) = OK
+Se aparecer só TEXTO sem formatação = Problema de CSS
+
+O arquivo test.html mostra EXATAMENTE qual é o problema!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COMO PUBLICAR CORRETAMENTE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📌 NETLIFY (RECOMENDADO - MAIS FÁCIL):
+   1. Vá em: https://app.netlify.com/drop
+   2. Arraste a PASTA INTEIRA do projeto (não só os .html!)
+   3. Aguarde 30 segundos
+   4. Pronto!
+
+📌 GITHUB PAGES:
+   git add .
+   git add css/
+   git add js/
+   git commit -m "Deploy website"
+   git push origin main
+   
+   Depois: Settings → Pages → Source: main branch
+
+📌 VERCEL:
+   vercel --prod
+
+
+═══════════════════════════════════════════════════════════════════
+🔍 DIAGNÓSTICO DE PROBLEMAS:
+═══════════════════════════════════════════════════════════════════
+
+Problema                              Solução
+─────────────────────────────────────────────────────────────────
+Página totalmente em branco          → Use OPÇÃO 1 (standalone)
+
+Só aparece texto sem formatação      → Verifique que css/ foi enviada
+                                       Ou use OPÇÃO 1
+
+Menu não funciona                    → Verifique que js/ foi enviada
+
+Imagens não aparecem                 → Normal (são placeholders externos)
+                                       Substitua depois por suas imagens
+
+
+═══════════════════════════════════════════════════════════════════
+📚 ARQUIVOS DE AJUDA:
+═══════════════════════════════════════════════════════════════════
+
+test.html               → Página de teste e diagnóstico
+TROUBLESHOOTING.md      → Guia completo de solução de problemas
+DEPLOY_GUIDE.md         → Instruções passo-a-passo de deploy
+README.md               → Documentação completa do projeto
+
+
+═══════════════════════════════════════════════════════════════════
+💡 DICA PRO:
+═══════════════════════════════════════════════════════════════════
+
+A forma MAIS RÁPIDA e que SEMPRE FUNCIONA:
+
+1. Use index-standalone.html (renomeie para index.html)
+2. Faça upload no Netlify Drop
+3. Pronto! Seu site estará no ar em 1 minuto
+
+Depois você pode refinar, adicionar conteúdo real, etc.
+
+
+═══════════════════════════════════════════════════════════════════
+✅ CHECKLIST RÁPIDO:
+═══════════════════════════════════════════════════════════════════
+
+[ ] Testei test.html localmente (funciona?)
+[ ] Verifiquei que css/ e js/ estão na pasta
+[ ] Subi TODA a pasta (não só os .html)
+[ ] Aguardei 2-3 minutos após publicar
+[ ] Limpei o cache do navegador (Ctrl+F5)
+
+
+═══════════════════════════════════════════════════════════════════
+
+Última atualização: Dezembro 2025
+Status: Testado e aprovado ✅

@@ -1,0 +1,18 @@
+# Documentation files
+*.md
+!README.md
+
+# Test files
+test*.html
+
+# Config files (keep for deployment)
+# .htaccess
+# web.config
+
+# PDF files
+*.pdf
+
+# Deployment
+node_modules/
+.cache/
+dist/

@@ -1,0 +1,73 @@
+# LISTA COMPLETA DE ARQUIVOS PARA DEPLOY NO CLOUDFLARE
+
+## ARQUIVOS HTML (8)
+✅ index.html
+✅ about.html
+✅ founder.html
+✅ services.html
+✅ technology.html
+✅ products.html
+✅ contact.html
+✅ news.html
+
+## ARQUIVOS DE CONFIGURAÇÃO (2)
+✅ _redirects
+✅ _headers
+
+## PASTA CSS (7 arquivos)
+✅ css/style.css
+✅ css/home.css
+✅ css/about.css
+✅ css/products.css
+✅ css/services.css
+✅ css/contact.css
+✅ css/gold-refinement.css
+
+## PASTA JS (5 arquivos)
+✅ js/main.js
+✅ js/i18n.js
+✅ js/auto-translate.js
+✅ js/products.js
+✅ js/map-init.js
+
+## PASTA IMAGES
+
+### Raiz da pasta images:
+✅ images/logo-guztec-oficial.png
+✅ images/jose-guzman-founder.jpg
+✅ images/hero-banner-industrial-video.mp4
+✅ images/sdt-rolling-mill-worker-vertical.jpg
+✅ images/guztec-office-team.jpg
+✅ images/guztec-warehouse-products.jpg
+
+### Subpasta flags:
+✅ images/flags/br.svg
+✅ images/flags/us.svg
+✅ images/flags/es.svg
+
+### Subpasta news (10 imagens):
+✅ images/news/industry-4-0-investment.jpg
+✅ images/news/rolling-oils-market.jpg
+✅ images/news/chinese-steel-challenge.jpg
+✅ images/news/arcelormittal-innovation.jpg
+✅ images/news/nucor-leadership.jpg
+✅ images/news/eco-friendly-lubricants.jpg
+✅ images/news/nbr-aluminum-cans.jpg
+✅ images/news/usiminas-csn-stability.jpg
+✅ images/news/ai-metallurgy.jpg
+✅ images/news/net-zero-steel.jpg
+
+---
+
+TOTAL: Aproximadamente 40 arquivos essenciais
+
+IMPORTANTE: 
+- NÃO incluir arquivos .md (são apenas documentação)
+- NÃO incluir arquivos de teste (test-*.html)
+- NÃO incluir Jose-Guzman-Resume.pdf (muito grande)
+- Incluir TUDO das pastas css/, js/, images/
+
+---
+
+TAMANHO ESTIMADO: ~15-20 MB
+TEMPO DE UPLOAD: 1-2 minutos

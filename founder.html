@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A Jornada de Sr. Sr. José Guzman - Da Curiosidade à Excelência Global">
+  <title>Sr. Sr. José Guzman - Founder & Chief Scientist | Guztec</title>
+  
+  <!-- Preconnect e DNS Prefetch -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome com lazy loading -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/gold-refinement.css">
+  <link rel="stylesheet" href="css/mobile-fixes.css">
+  <link rel="stylesheet" href="css/scale-adjustment.css">
+  <link rel="stylesheet" href="css/header-fix-universal.css">
+  
+  <!-- Critical CSS -->
+  <style>
+    body { margin: 0; padding-top: 0; font-family: 'Open Sans', sans-serif; }
+    
+    /* Hero interno específico */
+    .hero-founder {
+      position: relative;
+      min-height: 400px;
+      background-image: linear-gradient(rgba(0, 33, 71, 0.85), rgba(0, 61, 122, 0.8)), url('images/founder-laboratory-background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    
+    .hero-founder::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(0, 33, 71, 0.05) 0%, rgba(218, 165, 32, 0.05) 100%);
+      opacity: 1;
+    }
+    
+    /* Marca d'água hexagonal */
+    .hero-founder::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('images/watermark-guztec-hexagon.png');
+      background-position: center;
+      background-size: 80%;
+      background-repeat: no-repeat;
+      opacity: 0.08;
+      mix-blend-mode: overlay;
+      z-index: 1;
+      pointer-events: none;
+    }
+    
+    /* Seção do fundador */
+    .founder-intro {
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin: 4rem 0;
+    }
+    
+    .founder-photo {
+      position: relative;
+    }
+    
+    .founder-photo img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 4px solid #DAA520;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    }
+    
+    .founder-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: #DAA520;
+      color: #002147;
+      padding: 1rem 1.5rem;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.9rem;
+      box-shadow: 0 4px 12px rgba(218,165,32,0.4);
+    }
+    
+    /* Timeline */
+    .journey-timeline {
+      position: relative;
+      padding: 3rem 0;
+    }
+    
+    .journey-timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, #DAA520 0%, #002147 100%);
+      transform: translateX(-50%);
+    }
+    
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 4rem;
+      position: relative;
+    }
+    
+    .timeline-item:nth-child(even) .timeline-content {
+      grid-column: 1;
+      text-align: right;
+    }
+    
+    .timeline-item:nth-child(even) .timeline-icon {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    
+    .timeline-icon {
+      width: 80px;
+      height: 80px;
+      background: #DAA520;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 4px 20px rgba(218,165,32,0.4);
+    }
+    
+    .timeline-icon i {
+      font-size: 32px;
+      color: #002147;
+    }
+    
+    .timeline-content {
+      padding: 2rem;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      border-left: 4px solid #DAA520;
+    }
+    
+    .timeline-number {
+      color: #DAA520;
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    
+    .timeline-title {
+      color: #002147;
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+    
+    .timeline-text {
+      color: #555;
+      line-height: 1.8;
+      font-size: 1.05rem;
+    }
+    
+    /* Prêmios */
+    .awards-section {
+      background: linear-gradient(135deg, #002147 0%, #003d7a 100%);
+      color: white;
+      padding: 4rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .awards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    .award-card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      padding: 2rem;
+      border-radius: 8px;
+      border: 2px solid rgba(218,165,32,0.3);
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    
+    .award-card:hover {
+      transform: translateY(-10px);
+      border-color: #DAA520;
+      background: rgba(255,255,255,0.15);
+    }
+    
+    .award-icon {
+      font-size: 48px;
+      color: #DAA520;
+      margin-bottom: 1rem;
+    }
+    
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .founder-intro {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      
+      .timeline-item {
+        grid-template-columns: 1fr;
+      }
+      
+      .timeline-item:nth-child(even) .timeline-content {
+        text-align: left;
+      }
+      
+      .journey-timeline::before {
+        left: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER UNIFICADO - LOGO + NAVEGAÇÃO JUNTOS -->
+  <header class="header-unified" id="header">
+    <div class="container">
+      
+      <!-- Logo Grande Centralizado -->
+      <div class="logo-section">
+        <a href="index.html" class="logo">
+          <img src="images/logo-guztec-oficial.png?v=20260106" alt="Guztec - Chemical Technology & Innovation" class="logo-image">
+        </a>
+      </div>
+      
+    </div>
+    
+    <!-- Navegação com bordas douradas de ponta a ponta -->
+    <div class="nav-wrapper-full-width">
+      <div class="container">
+        <nav class="nav-section">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">Sobre</a></li>
+            <li><a href="founder.html" class="active" data-i18n="nav.founder">Fundador</a></li>
+            <li><a href="technology.html" data-i18n="nav.technology">Tecnologia</a></li>
+            <li><a href="solutions.html" data-i18n="nav.solutions">Soluções</a></li>
+            <li><a href="resources.html" data-i18n="nav.resources">Recursos</a></li>
+            <li><a href="events.html" data-i18n="nav.events">Eventos</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contato</a></li>
+          </ul>
+          
+          <!-- Language Selector -->
+          <div class="language-selector">
+            <a href="#" class="lang-option" data-lang="pt-BR" title="Português">
+              <img src="images/flags/br.svg" alt="Português">
+            </a>
+            <a href="#" class="lang-option" data-lang="en-US" title="English">
+              <img src="images/flags/us.svg" alt="English">
+            </a>
+            <a href="#" class="lang-option" data-lang="es" title="Español">
+              <img src="images/flags/es.svg" alt="Español">
+            </a>
+          </div>
+          
+          <!-- Mobile Menu Toggle -->
+          <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO FOUNDER -->
+  <section class="hero-founder">
+    <svg class="hexagon-decorative" style="top: 50px; right: 100px; width: 200px; height: 200px;" viewBox="0 0 100 100">
+      <polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="none" stroke="#DAA520" stroke-width="2" opacity="0.3"/>
+    </svg>
+    
+    <div class="container" style="position: relative; z-index: 2;">
+      <div style="text-align: center; color: white;">
+        <h1 style="font-size: 3.5rem; margin-bottom: 1rem; color: #DAA520;" data-i18n="founder.page.hero.title">
+          A Jornada de Sr. Sr. José Guzman
+        </h1>
+        <p style="font-size: 1.5rem; color: rgba(255,255,255,0.9);" data-i18n="founder.page.hero.subtitle">
+          Da Curiosidade à Excelência Global
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER INTRO -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="founder-intro">
+        <!-- Foto com neto e capacete com logo GuztecLub -->
+        <div class="founder-photo fade-in">
+          <img src="images/jose-guzman-neto-capacete-logo.jpg" 
+               alt="Sr. José Guzman, fundador da Guztec, com seu neto usando capacete GuztecLub com logo"
+               loading="lazy">
+          <div class="founder-badge">
+            <i class="fas fa-award"></i> <span data-i18n="founder.badge">Founder & Chief Scientist</span>
+          </div>
+        </div>
+        
+        <!-- Texto introdutório -->
+        <div class="fade-in">
+          <h2 style="color: #002147; font-size: 2.5rem; margin-bottom: 1.5rem;" data-i18n="founder.page.intro.name">
+            Sr. José Guzman
+          </h2>
+          <p style="color: #DAA520; font-size: 1.3rem; font-weight: 600; margin-bottom: 1.5rem;" data-i18n="founder.page.intro.credentials">
+            Summa Cum Laude em Química Orgânica | Pesquisador do Ano 1996
+          </p>
+          <p style="color: #555; font-size: 1.1rem; line-height: 1.8; margin-bottom: 1rem;" data-i18n="founder.page.intro.bio1">
+            De um menino de 10 anos que cruzou fronteiras sem falar inglês ao cientista que revolucionou 
+            a indústria de lubrificantes industriais em escala global.
+          </p>
+          <p style="color: #555; font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;" data-i18n="founder.page.intro.bio2">
+            Sua história é a prova de que dedicação, excelência técnica e integridade científica 
+            podem transformar não apenas uma vida, mas toda uma indústria.
+          </p>
+          
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem;">
+            <div style="text-align: center; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
+              <div style="font-size: 2rem; color: #DAA520; font-weight: bold;">50+</div>
+              <div style="color: #002147; font-size: 0.9rem;" data-i18n="founder.stats.years">Anos de Experiência</div>
+            </div>
+            <div style="text-align: center; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
+              <div style="font-size: 2rem; color: #DAA520; font-weight: bold;">20+</div>
+              <div style="color: #002147; font-size: 0.9rem;" data-i18n="founder.stats.countries">Países Atendidos</div>
+            </div>
+            <div style="text-align: center; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
+              <div style="font-size: 2rem; color: #DAA520; font-weight: bold;">$1M+</div>
+              <div style="color: #002147; font-size: 0.9rem;" data-i18n="founder.stats.roi">ROI Primeiro Ano</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY TIMELINE -->
+  <section class="section" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+    <div class="container">
+      <h2 class="section-title fade-in" style="text-align: center; margin-bottom: 3rem;">
+        A Jornada de Uma Vida
+      </h2>
+      
+      <div class="journey-timeline">
+        <!-- Etapa 1 -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-number">01. O CHAMADO</div>
+            <h3 class="timeline-title">O Menino de Michoacán</h3>
+            <p class="timeline-text">
+              Nascido em Zamora, Michoacán, Sr. Sr. José Guzman aprendeu cedo que o movimento faz parte do crescimento. 
+              Aos 10 anos, cruzou fronteiras com sua família em busca do sonho americano em Chicago. Sem falar 
+              inglês, enfrentou seu primeiro grande teste: tornar-se a voz de seu pai. Como intérprete da família 
+              e nos tribunais para outros latinos, descobriu que a comunicação e o serviço ao próximo seriam a 
+              base de sua trajetória.
+            </p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-child"></i>
+          </div>
+        </div>
+
+        <!-- Etapa 2 -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-icon">
+            <i class="fas fa-hammer"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-number" data-i18n="founder.page.step2.number">02. A PROVAÇÃO</div>
+            <h3 class="timeline-title" data-i18n="founder.page.step2.title">Forjado no Trabalho e no Conhecimento</h3>
+            <p class="timeline-text" data-i18n="founder.page.step2.desc">
+              A vida em Chicago foi o cenário onde sua ética de trabalho se tornou inabalável. José trabalhava 
+              para ajudar em casa enquanto se destacava na escola. Sua paixão por Biologia, Química e Física era 
+              evidente. Um momento crucial definiu seu caráter: ao receber uma oferta de emprego na biologia, 
+              cedeu a vaga ao irmão que precisava de trabalho. Dias depois, o destino o recompensou com uma 
+              oportunidade na Química, onde encontrou sua verdadeira vocação.
+            </p>
+          </div>
+        </div>
+
+        <!-- Etapa 3 -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-number" data-i18n="founder.page.step3.number">03. A ASCENSÃO</div>
+            <h3 class="timeline-title" data-i18n="founder.page.step3.title">A Busca pela Perfeição</h3>
+            <p class="timeline-text" data-i18n="founder.page.step3.desc">
+              José não aceitava nada menos que a excelência. Formou-se Summa Cum Laude em Química Orgânica pela 
+              Chicago State University. Essa dedicação o levou à Nalco Chemical Co., onde passou de supervisor de 
+              Controle de Qualidade a Pesquisador Sênior. Ali, consolidou a visão de que <strong>a qualidade do 
+              produto final é escrava da excelência da matéria-prima</strong>, implementando métodos rigorosos 
+              como o SPC (Statistical Process Control).
+            </p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+        </div>
+
+        <!-- Etapa 4 -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-number" data-i18n="founder.page.step4.number">04. A RECOMPENSA</div>
+            <h3 class="timeline-title" data-i18n="founder.page.step4.title">O Herói da Inovação</h3>
+            <p class="timeline-text" data-i18n="founder.page.step4.desc">
+              O talento de José para a formulação rendeu frutos extraordinários. Na Nalco, ele foi laureado com o 
+              prestigiado <strong>NALCO Gold Porta-Feed Award</strong>, concedido por desenvolver uma nova tecnologia 
+              que alcançou <strong>mais de USD 1 milhão em vendas logo em seu primeiro ano</strong> no mercado. Além 
+              disso, seu brilhantismo técnico foi reconhecido com o título de <strong>Pesquisador do Ano 
+              (Researcher of the Year Award) em 1996</strong>. Ele não apenas monitorava a qualidade; ele criava 
+              soluções que transformavam a indústria.
+            </p>
+          </div>
+        </div>
+
+        <!-- Etapa 5 -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-number" data-i18n="founder.page.step5.number">05. O CAMINHO DE VOLTA</div>
+            <h3 class="timeline-title" data-i18n="founder.page.step5.title">Décadas de Liderança Global</h3>
+            <p class="timeline-text" data-i18n="founder.page.step5.desc">
+              Após décadas de sucesso em gigantes globais como <strong>Nalco</strong>, <strong>D.I. Stuart</strong> 
+              e <strong>Kendo</strong> — onde gerenciou mercados estratégicos na América Latina, África do Sul e Índia, 
+              além de liderar projetos de formulação em 5 continentes — José decidiu que era hora de levar sua própria 
+              visão ao mundo. O que começou em 2008 como Guzman Technologies evoluiu para a <strong>Guztec</strong>.
+            </p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-industry"></i>
+          </div>
+        </div>
+
+        <!-- Etapa 6: 2015 - Fundação Guzman Technology -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-icon">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-number" data-i18n="founder.page.step6.number">06. A FUNDAÇÃO</div>
+            <h3 class="timeline-title" data-i18n="founder.page.step6.title">2015 - Nasce a Guzman Technology</h3>
+            <p class="timeline-text" data-i18n="founder.page.step6.desc">
+              Em 2015, Sr. Sr. José Guzman oficialmente estabeleceu a <strong>Guzman Technology</strong>, consolidando mais de 
+              40 anos de experiência em formulação de lubrificantes industriais de alta performance. A empresa nasceu 
+              com a missão de trazer ao mercado a mesma excelência técnica e rigor científico que José aplicou nas 
+              maiores corporações globais. Com 20 anos de experiência acumulada sob sua liderança direta, a empresa 
+              consolidou tecnologias exclusivas que superam os padrões das grandes corporações.
+            </p>
+          </div>
+        </div>
+
+        <!-- Etapa 7 -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-icon">
+            <i class="fas fa-globe-americas"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-number" data-i18n="founder.page.step7.number">07. O NOVO HORIZONTE</div>
+            <h3 class="timeline-title" data-i18n="founder.page.step7.title">Conquistando o Mercado Mundial</h3>
+            <p class="timeline-text" data-i18n="founder.page.step7.desc">
+              A Guztec inicia um capítulo de expansão acelerada. Com parcerias estratégicas já estabelecidas em 
+              países como <strong>Coreia do Sul, México e Brasil</strong> (com foco em gigantes como a Usiminas), 
+              a empresa entra em uma fase de crescimento definitivo para conquistar o mercado mundial. O Sr. Sr. Sr. José Guzman 
+              traz não apenas fórmulas premiadas, mas o compromisso de uma vida inteira dedicada à integridade técnica.
+            </p>
+          </div>
+        </div>
+
+        <!-- Etapa 8: 2025 - Guztec Global -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-number" data-i18n="founder.page.step8.number">08. A EXPANSÃO GLOBAL</div>
+            <h3 class="timeline-title" data-i18n="founder.page.step8.title">2025 - Guztec Global: O Projeto de Expansão</h3>
+            <p class="timeline-text" data-i18n="founder.page.step8.desc">
+              Em 2025, nasce o <strong>Guztec Global</strong>, um ambicioso projeto de expansão internacional que marca 
+              o início de uma nova era. Com uma estratégia focada em levar tecnologia química de ponta aos cinco continentes, 
+              a Guztec Global representa a consolidação de 50 anos de excelência científica em uma plataforma global. 
+              A Guztec não é apenas uma empresa de tecnologia química; <strong>é a promessa de que a ciência superior 
+              e a experiência global podem transformar a indústria em todos os continentes</strong>.
+            </p>
+          </div>
+          <div class="timeline-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- EMPRESAS PARCEIRAS / GLOBAL EXPERIENCE -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-header text-center fade-in">
+        <h2 class="section-title" data-i18n="founder.partners.title">Experiência Global Comprovada</h2>
+        <p class="section-subtitle" data-i18n="founder.partners.subtitle">
+          Décadas de liderança técnica em gigantes mundiais da indústria química
+        </p>
+      </div>
+
+      <div class="grid grid-3" style="gap: 2rem; margin-top: 3rem;">
+        
+        <!-- NALCO -->
+        <div class="card fade-in" style="text-align: center; padding: 2.5rem; border: 2px solid #e0e0e0; transition: all 0.3s;" onmouseover="this.style.borderColor='#DAA520'; this.style.transform='translateY(-5px)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'">
+          <div style="width: 100px; height: 100px; margin: 0 auto 1.5rem; border-radius: 50%; background: linear-gradient(135deg, #002147, #004080); display: flex; align-items: center; justify-content: center; border: 4px solid #DAA520;">
+            <i class="fas fa-award" style="font-size: 3rem; color: #DAA520;"></i>
+          </div>
+          <h3 style="color: #002147; font-size: 1.5rem; margin-bottom: 1rem; font-weight: 700;" data-i18n="founder.partners.nalco.name">
+            NALCO Chemical Co.
+          </h3>
+          <p style="color: #666; font-size: 1rem; line-height: 1.7; margin-bottom: 1rem;" data-i18n="founder.partners.nalco.role">
+            Pesquisador Sênior | Supervisor de Controle de Qualidade
+          </p>
+          <p style="color: #666; font-size: 0.95rem; line-height: 1.6;" data-i18n="founder.partners.nalco.achievement">
+            <i class="fas fa-trophy" style="color: #DAA520; margin-right: 0.5rem;"></i><strong>NALCO Gold Porta-Feed Award</strong> por tecnologia que gerou mais de USD 1 milhão no primeiro ano
+          </p>
+          <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-top: 0.75rem;" data-i18n="founder.partners.nalco.researcher">
+            <i class="fas fa-trophy" style="color: #DAA520; margin-right: 0.5rem;"></i><strong>Pesquisador do Ano 1996</strong>
+          </p>
+        </div>
+
+        <!-- D.I. STUART -->
+        <div class="card fade-in" style="text-align: center; padding: 2.5rem; border: 2px solid #e0e0e0; transition: all 0.3s;" onmouseover="this.style.borderColor='#DAA520'; this.style.transform='translateY(-5px)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'">
+          <div style="width: 100px; height: 100px; margin: 0 auto 1.5rem; border-radius: 50%; background: linear-gradient(135deg, #28a745, #20c997); display: flex; align-items: center; justify-content: center; border: 4px solid #002147;">
+            <i class="fas fa-globe-americas" style="font-size: 3rem; color: white;"></i>
+          </div>
+          <h3 style="color: #002147; font-size: 1.5rem; margin-bottom: 1rem; font-weight: 700;" data-i18n="founder.partners.stuart.name">
+            D.I. Stuart
+          </h3>
+          <p style="color: #666; font-size: 1rem; line-height: 1.7; margin-bottom: 1rem;" data-i18n="founder.partners.stuart.role">
+            Gerente Regional | América Latina, África do Sul, Índia
+          </p>
+          <p style="color: #666; font-size: 0.95rem; line-height: 1.6;" data-i18n="founder.partners.stuart.achievement">
+            <i class="fas fa-globe-americas" style="color: #28a745; margin-right: 0.5rem;"></i>Liderou operações em <strong>3 continentes simultâneos</strong>, estabelecendo parcerias estratégicas com principais siderúrgicas globais
+          </p>
+        </div>
+
+        <!-- KENDO -->
+        <div class="card fade-in" style="text-align: center; padding: 2.5rem; border: 2px solid #e0e0e0; transition: all 0.3s;" onmouseover="this.style.borderColor='#DAA520'; this.style.transform='translateY(-5px)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'">
+          <div style="width: 100px; height: 100px; margin: 0 auto 1.5rem; border-radius: 50%; background: linear-gradient(135deg, #6f42c1, #8b5cf6); display: flex; align-items: center; justify-content: center; border: 4px solid #DAA520;">
+            <i class="fas fa-flask" style="font-size: 3rem; color: white;"></i>
+          </div>
+          <h3 style="color: #002147; font-size: 1.5rem; margin-bottom: 1rem; font-weight: 700;" data-i18n="founder.partners.kendo.name">
+            Kendo Corporation
+          </h3>
+          <p style="color: #666; font-size: 1rem; line-height: 1.7; margin-bottom: 1rem;" data-i18n="founder.partners.kendo.role">
+            Líder de Projetos de Formulação | Mercados Asiáticos
+          </p>
+          <p style="color: #666; font-size: 0.95rem; line-height: 1.6;" data-i18n="founder.partners.kendo.achievement">
+            <i class="fas fa-microscope" style="color: #6f42c1; margin-right: 0.5rem;"></i>Desenvolveu <strong>formulações especializadas</strong> para mercados emergentes, expandindo presença em Ásia e Pacífico
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Estatística de Experiência Global -->
+      <div style="margin-top: 4rem; text-align: center; padding: 3rem; background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 12px; border: 2px solid #DAA520;">
+        <div style="display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap;">
+          <div class="fade-in">
+            <div style="font-size: 3.5rem; font-weight: 700; color: #002147; margin-bottom: 0.5rem;">50+</div>
+            <div style="font-size: 1.1rem; color: #666; text-transform: uppercase; letter-spacing: 1px;" data-i18n="founder.stats.years">
+              Anos de Experiência
+            </div>
+          </div>
+          <div class="fade-in">
+            <div style="font-size: 3.5rem; font-weight: 700; color: #28a745; margin-bottom: 0.5rem;">5</div>
+            <div style="font-size: 1.1rem; color: #666; text-transform: uppercase; letter-spacing: 1px;" data-i18n="founder.stats.continents">
+              Continentes
+            </div>
+          </div>
+          <div class="fade-in">
+            <div style="font-size: 3.5rem; font-weight: 700; color: #DAA520; margin-bottom: 0.5rem;">20+</div>
+            <div style="font-size: 1.1rem; color: #666; text-transform: uppercase; letter-spacing: 1px;" data-i18n="founder.stats.countries">
+              Países Atendidos
+            </div>
+          </div>
+        </div>
+        <p style="margin-top: 2rem; font-size: 1.2rem; color: #002147; font-style: italic; max-width: 800px; margin-left: auto; margin-right: auto;" data-i18n="founder.stats.quote">
+          "A excelência técnica não conhece fronteiras. Onde quer que haja uma usina siderúrgica buscando eficiência, 
+          há uma oportunidade de aplicar ciência de classe mundial."
+        </p>
+        <p style="margin-top: 1rem; font-size: 1rem; color: #666;" data-i18n="founder.stats.attribution">
+          — Sr. José Guzman
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AWARDS SECTION -->
+  <section class="awards-section">
+    <svg class="hexagon-decorative" style="top: 50px; left: 50px; width: 300px; height: 300px;" viewBox="0 0 100 100">
+      <polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="none" stroke="#DAA520" stroke-width="1" opacity="0.1"/>
+    </svg>
+    
+    <div class="container" style="position: relative; z-index: 2;">
+      <h2 class="section-title fade-in" style="text-align: center; color: white;" data-i18n="founder.page.awards.title">
+        Reconhecimento e Excelência
+      </h2>
+      <p style="text-align: center; color: rgba(255,255,255,0.9); font-size: 1.2rem; max-width: 800px; margin: 0 auto 3rem;" data-i18n="founder.page.awards.subtitle">
+        Uma carreira marcada por conquistas que transformaram a indústria química global
+      </p>
+      
+      <div class="awards-grid">
+        <div class="award-card fade-in">
+          <div class="award-icon"><i class="fas fa-medal"></i></div>
+          <h4 style="color: #DAA520; margin-bottom: 0.5rem;" data-i18n="founder.page.award1.title">NALCO Gold Award</h4>
+          <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;" data-i18n="founder.page.award1.desc">
+            Tecnologia que gerou $1M+ no primeiro ano
+          </p>
+        </div>
+        
+        <div class="award-card fade-in">
+          <div class="award-icon"><i class="fas fa-trophy"></i></div>
+          <h4 style="color: #DAA520; margin-bottom: 0.5rem;" data-i18n="founder.page.award2.title">Pesquisador do Ano 1996</h4>
+          <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;" data-i18n="founder.page.award2.desc">
+            Reconhecimento por excelência em pesquisa e inovação
+          </p>
+        </div>
+        
+        <div class="award-card fade-in">
+          <div class="award-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h4 style="color: #DAA520; margin-bottom: 0.5rem;" data-i18n="founder.page.award3.title">Summa Cum Laude</h4>
+          <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;" data-i18n="founder.page.award3.desc">
+            Chicago State University - Química Orgânica
+          </p>
+        </div>
+        
+        <div class="award-card fade-in">
+          <div class="award-icon"><i class="fas fa-globe"></i></div>
+          <h4 style="color: #DAA520; margin-bottom: 0.5rem;" data-i18n="founder.page.award4.title">Alcance Global</h4>
+          <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;" data-i18n="founder.page.award4.desc">
+            Projetos em 20+ países em 5 continentes
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE SECTION -->
+  <section class="section bg-white">
+    <div class="container">
+      <div style="max-width: 900px; margin: 0 auto; text-align: center; padding: 3rem;">
+        <i class="fas fa-quote-left" style="font-size: 48px; color: #DAA520; margin-bottom: 2rem;"></i>
+        <blockquote style="font-size: 1.8rem; color: #002147; font-style: italic; line-height: 1.6; margin-bottom: 2rem;" data-i18n="founder.page.quote">
+          "A qualidade do produto final é escrava da excelência da matéria-prima. 
+          Não há atalhos para a verdadeira excelência."
+        </blockquote>
+        <p style="color: #DAA520; font-size: 1.2rem; font-weight: 600;" data-i18n="founder.page.quote.author">
+          — Sr. Sr. José Guzman, Founder & Chief Scientist
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section" style="background: linear-gradient(135deg, #002147 0%, #003d7a 100%); color: white; text-align: center;">
+    <div class="container">
+      <h2 style="color: #DAA520; font-size: 2.5rem; margin-bottom: 1.5rem;" data-i18n="founder.page.cta.title">
+        Junte-se à Próxima Geração de Excelência
+      </h2>
+      <p style="font-size: 1.2rem; margin-bottom: 2rem; color: rgba(255,255,255,0.9);" data-i18n="founder.page.cta.subtitle">
+        Descubra como a tecnologia Guztec pode transformar sua operação industrial
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn" style="background: #DAA520; color: #002147; padding: 1rem 2rem; font-size: 1.1rem;">
+          <i class="fas fa-envelope"></i> <span data-i18n="founder.page.cta.contact">Entre em Contato</span>
+        </a>
+        <a href="technology.html" class="btn" style="background: rgba(255,255,255,0.1); color: white; border: 2px solid white; padding: 1rem 2rem; font-size: 1.1rem;">
+          <i class="fas fa-flask"></i> <span data-i18n="founder.page.cta.technology">Conheça Nossa Tecnologia</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <svg class="hexagon-decorative" style="top: 50px; left: 50px; width: 300px; height: 300px;" viewBox="0 0 100 100">
+      <polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="none" stroke="#DAA520" stroke-width="1" opacity="0.05"/>
+    </svg>
+
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <div class="footer-logo">
+            <img src="images/logo-guztec-oficial.png" alt="Guztec" style="height: 80px; width: auto; margin-bottom: 1rem;">
+          </div>
+          <p class="footer-tagline">"Química Superior"</p>
+          <p>Liderando a indústria química através da inovação sustentável.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Links Rápidos</h4>
+          <a href="index.html">Home</a>
+          <a href="tel:1800.888.9766">1800.888.9766</a>
+          <a href="https://www.guztec.com">www.Guztec.com</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Sobre</h4>
+          <a href="about.html">Sobre</a>
+          <a href="services.html">Serviços</a>
+          <a href="technology.html">Tecnologia</a>
+          <a href="contact.html">Contato</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Redes Sociais</h4>
+          <a href="#">Empresa</a>
+          <a href="#">Termos</a>
+          <a href="#">Política de Privacidade</a>
+          
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)">
+              <i class="fab fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <p>&copy; 2025 Guztec. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS com defer -->
+  <script src="js/i18n.js" defer></script>
+  <script src="js/auto-translate.js" defer></script>
+  <script src="js/header-scroll.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

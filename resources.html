@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guztec Resources - Blog, Case Studies, White Papers and Downloads">
+  <title>Recursos - Guztec</title>
+  
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mobile-fixes.css">
+  <link rel="stylesheet" href="css/scale-adjustment.css">
+  <link rel="stylesheet" href="css/gold-refinement.css">
+  <link rel="stylesheet" href="css/responsive-unified.css">
+  <link rel="stylesheet" href="css/header-fix-universal.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- HEADER UNIFICADO - LOGO + NAVEGAÇÃO JUNTOS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <header class="header-unified" id="header">
+    <div class="container">
+      
+      <!-- Logo Grande Centralizado -->
+      <div class="logo-section">
+        <a href="index.html" class="logo">
+          <img src="images/logo-guztec-oficial.png?v=20260106" alt="Guztec - Chemical Technology & Innovation" class="logo-image">
+        </a>
+      </div>
+      
+    </div>
+    
+    <!-- Navegação com bordas douradas de ponta a ponta -->
+    <div class="nav-wrapper-full-width">
+      <div class="container">
+        <nav class="nav-section">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">Sobre</a></li>
+            <li><a href="founder.html" data-i18n="nav.founder">Fundador</a></li>
+            <li><a href="technology.html" data-i18n="nav.technology">Tecnologia</a></li>
+            <li><a href="solutions.html" data-i18n="nav.solutions">Soluções</a></li>
+            <li><a href="resources.html" class="active" data-i18n="nav.resources">Recursos</a></li>
+            <li><a href="events.html" data-i18n="nav.events">Eventos</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contato</a></li>
+          </ul>
+          
+          <!-- Language Selector -->
+          <div class="language-selector">
+            <a href="#" class="lang-option" data-lang="pt-BR" title="Português">
+              <img src="images/flags/br.svg" alt="Português">
+            </a>
+            <a href="#" class="lang-option" data-lang="en-US" title="English">
+              <img src="images/flags/us.svg" alt="English">
+            </a>
+            <a href="#" class="lang-option" data-lang="es" title="Español">
+              <img src="images/flags/es.svg" alt="Español">
+            </a>
+          </div>
+          
+          <!-- Mobile Menu Toggle -->
+          <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- HERO SECTION -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="hero-internal" style="background-image: linear-gradient(rgba(15, 53, 84, 0.85), rgba(0, 33, 71, 0.8)), url('images/foto-5-equipe-colaborando.jpg'); background-size: cover; background-position: center;">
+
+    <div class="hero-content">
+      <h1 class="hero-title" data-i18n="resources.hero.title">Centro de Recursos</h1>
+      <p class="hero-subtitle" data-i18n="resources.hero.subtitle">Conteúdo, Cases e Materiais Técnicos</p>
+      <!-- Breadcrumb removido - faixa azul limpa -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- NAVIGATION TABS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-white" style="padding: 2rem 0; border-bottom: 2px solid #e0e0e0;">
+    <div class="container">
+      <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+        <a href="#cases" style="text-decoration: none; color: #002147; font-weight: 600; padding: 0.75rem 1.5rem; border-bottom: 3px solid #DAA520; transition: all 0.3s;" data-i18n="resources.nav.cases">
+          <i class="fas fa-chart-line"></i> Case Studies
+        </a>
+        <a href="#blog" style="text-decoration: none; color: #666; font-weight: 600; padding: 0.75rem 1.5rem; border-bottom: 3px solid transparent; transition: all 0.3s;" data-i18n="resources.nav.blog">
+          <i class="fas fa-newspaper"></i> Blog & Notícias
+        </a>
+        <a href="#downloads" style="text-decoration: none; color: #666; font-weight: 600; padding: 0.75rem 1.5rem; border-bottom: 3px solid transparent; transition: all 0.3s;" data-i18n="resources.nav.downloads">
+          <i class="fas fa-download"></i> Downloads
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- SEÇÃO 1: CASE STUDIES -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-light" id="cases">
+    <div class="container">
+      <div class="section-header text-center fade-in">
+        <h2 class="section-title" data-i18n="resources.cases.title">Case Studies</h2>
+        <p class="section-subtitle" data-i18n="resources.cases.subtitle">Resultados Comprovados em Diferentes Mercados</p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Case 1: Argentina -->
+        <div class="card fade-in" style="border-left: 4px solid #DAA520;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+            <div style="background: linear-gradient(135deg, #002147, #004080); width: 60px; height: 60px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+              <i class="fas fa-globe-americas" style="font-size: 1.8rem; color: #DAA520;"></i>
+            </div>
+            <div>
+              <h3 style="color: #002147; margin: 0; font-size: 1.3rem;" data-i18n="resources.case1.title">Argentina</h3>
+              <span style="color: #666; font-size: 0.9rem;" data-i18n="resources.case1.year">2010</span>
+            </div>
+          </div>
+          
+          <h4 style="color: #DAA520; font-size: 1.5rem; margin-bottom: 0.5rem;" data-i18n="resources.case1.roi">USD 3 Milhões no 1º Ano</h4>
+          <p style="color: #555; line-height: 1.7; margin-bottom: 1.5rem;" data-i18n="resources.case1.desc">
+            Primeiro teste internacional da tecnologia SDT em usina siderúrgica argentina. 
+            Redução de 40% em custos operacionais e eliminação de linhas de limpeza.
+          </p>
+          
+          <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+            <h5 style="color: #002147; margin: 0 0 0.75rem 0; font-size: 0.95rem;" data-i18n="resources.case1.benefits.title">Benefícios Alcançados:</h5>
+            <ul style="margin: 0; padding-left: 1.25rem; color: #555; font-size: 0.95rem;">
+              <li data-i18n="resources.case1.benefit1">40% redução custos operacionais</li>
+              <li data-i18n="resources.case1.benefit2">Eliminação de linhas de limpeza</li>
+              <li data-i18n="resources.case1.benefit3">20% aumento de produtividade</li>
+            </ul>
+          </div>
+          
+          <a href="contact.html" class="btn btn-primary" data-i18n="resources.contact.team">
+            Entre em Contato
+          </a>
+        </div>
+
+        <!-- Case 2: Brasil - Usina X -->
+        <div class="card fade-in" style="border-left: 4px solid #DAA520;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+            <div style="background: linear-gradient(135deg, #002147, #004080); width: 60px; height: 60px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+              <i class="fas fa-industry" style="font-size: 1.8rem; color: #DAA520;"></i>
+            </div>
+            <div>
+              <h3 style="color: #002147; margin: 0; font-size: 1.3rem;" data-i18n="resources.case2.title">Brasil - Usina X</h3>
+              <span style="color: #666; font-size: 0.9rem;" data-i18n="resources.case2.year">2015</span>
+            </div>
+          </div>
+          
+          <h4 style="color: #DAA520; font-size: 1.5rem; margin-bottom: 0.5rem;" data-i18n="resources.case2.roi">Mais de USD 1 Milhão/Ano</h4>
+          <p style="color: #555; line-height: 1.7; margin-bottom: 1.5rem;" data-i18n="resources.case2.desc">
+            Implementação completa da tecnologia ADT em laminação a quente. 
+            Redução de 35% no consumo de óleos de laminação e aumento de 25% na vida útil dos cilindros.
+          </p>
+          
+          <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+            <h5 style="color: #002147; margin: 0 0 0.75rem 0; font-size: 0.95rem;" data-i18n="resources.case2.benefits.title">Resultados Medidos:</h5>
+            <ul style="margin: 0; padding-left: 1.25rem; color: #555; font-size: 0.95rem;">
+              <li data-i18n="resources.case2.benefit1">35% redução consumo de óleos</li>
+              <li data-i18n="resources.case2.benefit2">25% aumento vida útil cilindros</li>
+              <li data-i18n="resources.case2.benefit3">15% aumento velocidade linha</li>
+            </ul>
+          </div>
+          
+          <a href="contact.html" class="btn btn-primary" data-i18n="resources.contact.team">
+            Entre em Contato
+          </a>
+        </div>
+
+        <!-- Case 3: México -->
+        <div class="card fade-in" style="border-left: 4px solid #DAA520;">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+            <div style="background: linear-gradient(135deg, #002147, #004080); width: 60px; height: 60px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+              <i class="fas fa-cog" style="font-size: 1.8rem; color: #DAA520;"></i>
+            </div>
+            <div>
+              <h3 style="color: #002147; margin: 0; font-size: 1.3rem;" data-i18n="resources.case3.title">México - Setor Automotivo</h3>
+              <span style="color: #666; font-size: 0.9rem;" data-i18n="resources.case3.year">2018</span>
+            </div>
+          </div>
+          
+          <h4 style="color: #DAA520; font-size: 1.5rem; margin-bottom: 0.5rem;" data-i18n="resources.case3.roi">30% Redução de Custos</h4>
+          <p style="color: #555; line-height: 1.7; margin-bottom: 1.5rem;" data-i18n="resources.case3.desc">
+            Aplicação de tecnologia SDT em laminação a frio para chapas automotivas. 
+            Qualidade superficial superior, redução de refugos e eliminação de reprocessamento.
+          </p>
+          
+          <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+            <h5 style="color: #002147; margin: 0 0 0.75rem 0; font-size: 0.95rem;" data-i18n="resources.case3.benefits.title">Conquistas:</h5>
+            <ul style="margin: 0; padding-left: 1.25rem; color: #555; font-size: 0.95rem;">
+              <li data-i18n="resources.case3.benefit1">30% redução total de custos</li>
+              <li data-i18n="resources.case3.benefit2">Eliminação de reprocessamento</li>
+              <li data-i18n="resources.case3.benefit3">Qualidade superficial superior</li>
+            </ul>
+          </div>
+          
+          <a href="contact.html" class="btn btn-primary" data-i18n="resources.contact.team">
+            Entre em Contato
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: 3rem;">
+        <p style="color: #666; font-size: 1.1rem; margin-bottom: 1.5rem;" data-i18n="resources.cases.cta.text">
+          Quer saber como podemos ajudar sua operação a alcançar resultados semelhantes?
+        </p>
+        <a href="contact.html" class="btn btn-secondary" data-i18n="resources.cases.cta.button">
+          <i class="fas fa-comments"></i> Fale com Nossa Equipe Técnica
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- SEÇÃO 2: BLOG & NOTÍCIAS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-white" id="blog">
+    <div class="container">
+      <div class="section-header text-center fade-in">
+        <h2 class="section-title" data-i18n="resources.blog.title">Blog & Notícias do Setor</h2>
+        <p class="section-subtitle" data-i18n="resources.blog.subtitle">Acompanhe as últimas tendências da indústria siderúrgica</p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Artigo 1 -->
+        <article class="card fade-in" style="padding: 0; overflow: hidden;">
+          <img src="images/news/industry-4-0-investment.jpg" 
+               alt="Investimento Indústria 4.0" 
+               style="width: 100%; height: 200px; object-fit: cover;"
+               loading="lazy">
+          <div style="padding: 1.5rem;">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+              <span style="background: #DAA520; color: #002147; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700;" data-i18n="news.tag.investment">INVESTIMENTO</span>
+              <span style="color: #666; font-size: 0.875rem;">2025</span>
+            </div>
+            <h3 style="color: #002147; margin: 0 0 1rem 0; font-size: 1.25rem;" data-i18n="news.article1.title">
+              Investimento de R$ 100 Bilhões na Siderurgia
+            </h3>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;" data-i18n="news.article1.summary">
+              A digitalização das usinas em 2025 exige insumos estáveis para alimentar algoritmos de IA.
+            </p>
+            <a href="#" style="color: #DAA520; font-weight: 600; text-decoration: none;" data-i18n="common.read.more">
+              Leia Mais <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Artigo 2 -->
+        <article class="card fade-in" style="padding: 0; overflow: hidden;">
+          <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #002147, #004080); display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-chart-line" style="font-size: 4rem; color: #DAA520; opacity: 0.3;"></i>
+          </div>
+          <div style="padding: 1.5rem;">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+              <span style="background: #DAA520; color: #002147; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700;" data-i18n="news.tag.market">MERCADO</span>
+              <span style="color: #666; font-size: 0.875rem;">2025</span>
+            </div>
+            <h3 style="color: #002147; margin: 0 0 1rem 0; font-size: 1.25rem;" data-i18n="news.article2.title">
+              Mercado de Óleos de Laminação: USD 2 Bilhões
+            </h3>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;" data-i18n="news.article2.summary">
+              Crescimento do mercado global de óleos especializados para laminação de aço.
+            </p>
+            <a href="#" style="color: #DAA520; font-weight: 600; text-decoration: none;" data-i18n="common.read.more">
+              Leia Mais <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Artigo 3 -->
+        <article class="card fade-in" style="padding: 0; overflow: hidden;">
+          <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #002147, #004080); display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-leaf" style="font-size: 4rem; color: #DAA520; opacity: 0.3;"></i>
+          </div>
+          <div style="padding: 1.5rem;">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+              <span style="background: #28a745; color: white; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700;" data-i18n="news.tag.sustainability">SUSTENTABILIDADE</span>
+              <span style="color: #666; font-size: 0.875rem;">2025</span>
+            </div>
+            <h3 style="color: #002147; margin: 0 0 1rem 0; font-size: 1.25rem;" data-i18n="news.article3.title">
+              Aço Net-Zero: Como a Química Viabiliza a Descarbonização
+            </h3>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;" data-i18n="news.article3.summary">
+              Tecnologias químicas são fundamentais para a produção de aço verde e sustentável.
+            </p>
+            <a href="#" style="color: #DAA520; font-weight: 600; text-decoration: none;" data-i18n="common.read.more">
+              Leia Mais <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center" style="margin-top: 3rem;">
+        <a href="news.html" class="btn btn-secondary" data-i18n="resources.blog.view.all">
+          Ver Todas as Notícias
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- SEÇÃO 3: DOWNLOADS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <section class="section bg-light" id="downloads">
+    <div class="container">
+      <div class="section-header text-center fade-in">
+        <h2 class="section-title" data-i18n="resources.downloads.title">Downloads</h2>
+        <p class="section-subtitle" data-i18n="resources.downloads.subtitle">Catálogos, White Papers e Documentação Técnica</p>
+      </div>
+
+      <div class="grid grid-2" style="max-width: 900px; margin: 0 auto;">
+        <!-- White Paper SDT -->
+        <div class="card fade-in" style="border: 2px solid #e0e0e0; transition: all 0.3s;">
+          <div style="display: flex; align-items: flex-start; gap: 1.5rem;">
+            <div style="background: linear-gradient(135deg, #002147, #004080); width: 80px; height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <i class="fas fa-file-pdf" style="font-size: 2.5rem; color: #DAA520;"></i>
+            </div>
+            <div style="flex: 1;">
+              <h3 style="color: #002147; margin: 0 0 0.5rem 0; font-size: 1.3rem;" data-i18n="resources.download1.title">
+                White Paper: Tecnologia SDT
+              </h3>
+              <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;" data-i18n="resources.download1.desc">
+                Análise técnica completa da Super Dispersion Technology, composição química, aplicações e resultados comprovados.
+              </p>
+              <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                <span style="color: #999; font-size: 0.85rem;">
+                  <i class="fas fa-file"></i> PDF, 2.4 MB
+                </span>
+                <a href="#" class="btn btn-primary" style="font-size: 0.9rem; padding: 0.5rem 1rem;" data-i18n="common.download">
+                  <i class="fas fa-download"></i> Download
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- White Paper ADT -->
+        <div class="card fade-in" style="border: 2px solid #e0e0e0; transition: all 0.3s;">
+          <div style="display: flex; align-items: flex-start; gap: 1.5rem;">
+            <div style="background: linear-gradient(135deg, #002147, #004080); width: 80px; height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <i class="fas fa-file-pdf" style="font-size: 2.5rem; color: #DAA520;"></i>
+            </div>
+            <div style="flex: 1;">
+              <h3 style="color: #002147; margin: 0 0 0.5rem 0; font-size: 1.3rem;" data-i18n="resources.download2.title">
+                White Paper: Tecnologia ADT
+              </h3>
+              <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;" data-i18n="resources.download2.desc">
+                Documentação técnica da Advanced Dispersion Technology para laminação a quente e aplicações de alta carga.
+              </p>
+              <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                <span style="color: #999; font-size: 0.85rem;">
+                  <i class="fas fa-file"></i> PDF, 3.1 MB
+                </span>
+                <a href="#" class="btn btn-primary" style="font-size: 0.9rem; padding: 0.5rem 1rem;" data-i18n="common.download">
+                  <i class="fas fa-download"></i> Download
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catálogo de Produtos -->
+        <div class="card fade-in" style="border: 2px solid #e0e0e0; transition: all 0.3s;">
+          <div style="display: flex; align-items: flex-start; gap: 1.5rem;">
+            <div style="background: linear-gradient(135deg, #DAA520, #B8860B); width: 80px; height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <i class="fas fa-book" style="font-size: 2.5rem; color: #002147;"></i>
+            </div>
+            <div style="flex: 1;">
+              <h3 style="color: #002147; margin: 0 0 0.5rem 0; font-size: 1.3rem;" data-i18n="resources.download3.title">
+                Catálogo de Produtos 2025
+              </h3>
+              <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;" data-i18n="resources.download3.desc">
+                Portfólio completo de soluções químicas: óleos de laminação, pickle oils, fluidos hidráulicos e rust preventives.
+              </p>
+              <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                <span style="color: #999; font-size: 0.85rem;">
+                  <i class="fas fa-file"></i> PDF, 5.8 MB
+                </span>
+                <a href="#" class="btn btn-primary" style="font-size: 0.9rem; padding: 0.5rem 1rem;" data-i18n="common.download">
+                  <i class="fas fa-download"></i> Download
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guia de Aplicação -->
+        <div class="card fade-in" style="border: 2px solid #e0e0e0; transition: all 0.3s;">
+          <div style="display: flex; align-items: flex-start; gap: 1.5rem;">
+            <div style="background: linear-gradient(135deg, #DAA520, #B8860B); width: 80px; height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <i class="fas fa-tools" style="font-size: 2.5rem; color: #002147;"></i>
+            </div>
+            <div style="flex: 1;">
+              <h3 style="color: #002147; margin: 0 0 0.5rem 0; font-size: 1.3rem;" data-i18n="resources.download4.title">
+                Guia de Aplicação Técnica
+              </h3>
+              <p style="color: #666; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;" data-i18n="resources.download4.desc">
+                Manual prático de aplicação por tipo de aço, velocidade de laminação e condições de processo.
+              </p>
+              <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                <span style="color: #999; font-size: 0.85rem;">
+                  <i class="fas fa-file"></i> PDF, 1.9 MB
+                </span>
+                <a href="#" class="btn btn-primary" style="font-size: 0.9rem; padding: 0.5rem 1rem;" data-i18n="common.download">
+                  <i class="fas fa-download"></i> Download
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA para solicitar materiais personalizados -->
+      <div style="background: linear-gradient(135deg, #002147, #004080); border-radius: 12px; padding: 3rem 2rem; text-align: center; color: white; margin-top: 3rem;">
+        <h3 style="color: white; margin: 0 0 1rem 0; font-size: 1.8rem;" data-i18n="resources.downloads.cta.title">
+          Precisa de Materiais Personalizados?
+        </h3>
+        <p style="font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.9;" data-i18n="resources.downloads.cta.subtitle">
+          Nossa equipe pode preparar análises técnicas específicas para sua operação
+        </p>
+        <a href="contact.html" class="btn btn-primary" style="background: #DAA520; color: #002147; border: none;" data-i18n="resources.downloads.cta.button">
+          <i class="fas fa-envelope"></i> Solicitar Análise Personalizada
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <svg class="hexagon-decorative" style="top: 50px; left: 50px; width: 300px; height: 300px;" viewBox="0 0 100 100">
+      <polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="none" stroke="#DAA520" stroke-width="1" opacity="0.05"/>
+    </svg>
+
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <div class="footer-logo">
+            <img src="images/logo-guztec-oficial.png?v=20260106" alt="Guztec" style="height: 80px; width: auto; margin-bottom: 1rem;">
+          </div>
+          <p class="footer-tagline" data-i18n="footer.slogan">"Greater Chemistry"</p>
+          <p data-i18n="footer.description">Leading the chemical industry through sustainable innovation.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-i18n="footer.quicklinks">Quick Links</h4>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="tel:1800.888.9766">1800.888.9766</a>
+          <a href="https://www.guztec.com">www.Guztec.com</a>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-i18n="footer.about">About</h4>
+          <a href="about.html" data-i18n="nav.about">Sobre</a>
+          <a href="solutions.html" data-i18n="nav.solutions">Soluções</a>
+          <a href="technology.html" data-i18n="nav.technology">Tecnologia</a>
+          <a href="resources.html" data-i18n="nav.resources">Recursos</a>
+          <a href="contact.html" data-i18n="nav.contact">Contato</a>
+        </div>
+
+        <div class="footer-column">
+          <h4 data-i18n="footer.social">Social Media</h4>
+          <a href="#" data-i18n="footer.about.company">Company</a>
+          <a href="#" data-i18n="footer.terms">Terms</a>
+          <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+          
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <p data-i18n="footer.copyright">&copy; 2025 Guztec. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!-- SCRIPTS -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <script src="js/i18n.js"></script>
+  <script src="js/auto-translate.js"></script>
+  <script src="js/header-scroll.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
